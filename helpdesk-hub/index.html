@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HelpDesk Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="in">
+<div class="brand"><div class="logo">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+        <path d="M4 7h16M4 12h10M4 17h7"/><circle cx="18" cy="16" r="3"/>
+    </svg></div><div class="name">HelpDesk Hub<small>by Shivani Patel</small></div></div>
+<nav aria-label="Sections"><button id="t-tickets" class="on">Tickets</button><button id="t-dash">Dashboard</button><button id="t-kb">Knowledge base</button>
+    <button id="about-btn" class="about-btn">About this project</button></nav>
+</div></header>
+
+<main>
+<section id="v-tickets">
+<div class="layout">
+<form class="card" id="f">
+<h2>New ticket</h2>
+<label>Issue summary<input id="f-title" required placeholder="Outlook keeps asking for password"></label>
+<label>Requested by<input id="f-user" required placeholder="Priya Shah, Finance"></label>
+<div class="row2">
+<label>Category<select id="f-cat"><option>Microsoft 365</option><option>Network / VPN</option><option>Hardware</option><option>Access / Accounts</option><option>Software</option><option>Printer</option></select></label>
+<label>Priority<select id="f-pri"><option value="P1">P1</option><option value="P2">P2</option><option value="P3" selected>P3</option><option value="P4">P4</option></select></label>
+</div>
+<label>Details<textarea id="f-desc" placeholder="What happened, error message, steps tried"></textarea></label>
+<button class="btn p" type="submit">Create ticket</button>
+</form>
+<div>
+<div class="bar"><input id="q" type="search" placeholder="Search tickets" aria-label="Search tickets"><select id="fp" aria-label="Filter by priority"><option value="">All priorities</option><option>P1</option><option>P2</option><option>P3</option><option>P4</option></select><button class="btn g" id="csv">Export CSV</button></div>
+<div class="cols">
+<div class="card col"><h3>Open <span id="c-open">0</span></h3><div id="l-open"></div></div>
+<div class="card col"><h3>In progress <span id="c-prog">0</span></h3><div id="l-prog"></div></div>
+<div class="card col"><h3>Resolved <span id="c-done">0</span></h3><div id="l-done"></div></div>
+</div>
+<p class="note">Starts with sample tickets. Your tickets are saved in this browser.</p>
+</div>
+</div>
+</section>
+
+<section id="v-dash" hidden>
+<div class="stats">
+<div class="card stat"><span>Open tickets</span><b id="s-open">0</b></div>
+<div class="card stat"><span>Breaching SLA</span><b id="s-late" style="color:var(--p1)">0</b></div>
+<div class="card stat"><span>Resolved</span><b id="s-done" style="color:var(--ok)">0</b></div>
+<div class="card stat"><span>Avg. resolution</span><b id="s-avg">–</b></div>
+</div>
+<div class="two">
+<div class="card panel"><h3>Tickets by category</h3><div id="b-cat"></div></div>
+<div class="card panel"><h3>Open tickets by priority</h3><div id="b-pri"></div></div>
+</div>
+</section>
+
+<section id="v-kb" hidden>
+<div class="kbgrid">
+<form class="card" id="k">
+<h2>New article</h2>
+<label>Title<input id="k-title" required placeholder="Reset a locked account"></label>
+<label>Category<select id="k-cat"><option>Microsoft 365</option><option>Network / VPN</option><option>Hardware</option><option>Access / Accounts</option><option>Software</option><option>Printer</option></select></label>
+<label>Steps<textarea id="k-body" required placeholder="1. ...&#10;2. ..."></textarea></label>
+<button class="btn p" type="submit">Save article</button>
+</form>
+<div><div class="bar"><input id="kq" type="search" placeholder="Search knowledge base" aria-label="Search knowledge base"></div><div id="kl"></div></div>
+</div>
+</section>
+</main>
+<dialog id="about" aria-labelledby="about-title">
+<div class="about-top">
+<p class="about-kicker">A project by Shivani Patel</p>
+<h2 id="about-title">HelpDesk Hub</h2>
+<p>A simple IT service desk app that shows how support teams log, prioritize and solve technical issues. I built it to combine my IT support experience with my programming skills from Durham College.</p>
+</div>
+<div class="about-body">
+<h3>What it does</h3>
+<ul>
+<li>Creates IT tickets with a category and priority (P1 to P4)</li>
+<li>Tracks each ticket from Open to In progress to Resolved</li>
+<li>Counts down SLA deadlines and flags overdue tickets</li>
+<li>Shows a live dashboard of ticket stats</li>
+<li>Keeps a searchable knowledge base of common fixes</li>
+<li>Saves everything in the browser</li>
+</ul>
+<h3>Built with</h3>
+<div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>localStorage</span><span>GitHub Pages</span></div>
+<p class="about-contact">Shivani Patel · Oshawa, ON · shivani503900@gmail.com</p>
+<button class="btn p" id="about-close">Close</button>
+</div>
+</dialog>
+<script src="script.js"></script>
+</body>
+</html>
