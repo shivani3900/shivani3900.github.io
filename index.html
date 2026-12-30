@@ -1,45 +1,103 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <title>Birdwatching</title>
-    <link href="https://fonts.googleapis.com/css?family=Roboto+Condensed:300%7CCinzel+Decorative:700" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-    <!--[if lt IE 9]>
-      <script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.js"></script>
-    <![endif]-->
-  </head>
-  <body>
-    <header>
-      <h1>Birdwatching</h1>
-      <img src="dove.png" alt="a simple dove logo">
-      <nav>
-        <ul>
-          <li><span>Home</span></li>
-          <li><a href="#">Get started</a></li>
-          <li><a href="#">Photos</a></li>
-          <li><a href="#">Gear</a></li>
-          <li><a href="#">Forum</a></li>
-        </ul>
-      </nav>
-    </header>
-    <main>
-      <section>
-        <h2>Welcome</h2>
-        <p>Welcome to our fake birdwatching site. If this were a real site, it would be the ideal place to come to learn more about birdwatching, whether you are a beginner looking to learn how to get into birding, or an expert wanting to share ideas, tips, and photos with other like-minded people.</p>
-        <p>So don't waste time! Get what you need, then turn off that computer and get out into the great outdoors!</p>
-      </section>
-      <aside>
-        <h2>Favourite photos</h2>
-        <a href="favorite-1.jpg"><img src="favorite-1_th.jpg" alt="Small black bird, black claws, long black slender beak, links to larger version of the image"></a>
-        <a href="favorite-2.jpg"><img src="favorite-2_th.jpg" alt="Top half of a pretty bird with bright blue plumage on neck, light colored beak, blue headdress, links to larger version of the image"></a>
-        <a href="favorite-3.jpg"><img src="favorite-3_th.jpg" alt="Top half of a large bird with white plumage, very long curved narrow light colored break, links to larger version of the image"></a>
-        <a href="favorite-4.jpg"><img src="favorite-4_th.jpg" alt="Large bird, mostly white plumage with black plumage on back and rear, long straight white beak, links to larger version of the image"></a>
-      </aside>
-    </main>
-    <footer>
-      <p>This fake website example is CC0 — any part of this code may be reused in any way you wish. Original example written by Chris Mills, 2016.</p>
-      <p><a href="http://game-icons.net/lorc/originals/dove.html">Dove icon</a> by Lorc.</p>
-    </footer>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shivani Patel | Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f2f8fe;--card:#fff;--ink:#14263d;--soft:#55657a;--line:#d6e6f5;--blue:#cfe8ff;--blue2:#a8d8ff;--orange:#ffbe85;--dark:#1f4e79}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+header{background:var(--blue)}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:16px 0}
+nav b{font-size:19px;color:var(--dark)}
+nav div{display:flex;gap:6px;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:600;color:var(--dark);padding:8px 14px;border-radius:999px}
+nav a:hover{background:#fff}
+.hero{padding:56px 0 64px}
+.hero h1{font-size:clamp(34px,5vw,52px);line-height:1.1;margin:0 0 14px;color:var(--dark)}
+.hero p{font-size:18px;max-width:640px;margin:0 0 26px;color:var(--ink)}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:12px}
+.btn.o{background:var(--orange);color:#4a2500;box-shadow:0 4px 14px rgba(255,190,133,.55)}
+.btn.w{background:#fff;color:var(--dark)}
+section{padding:56px 0}
+h2{font-size:30px;margin:0 0 8px;color:var(--dark)}
+.sub{color:var(--soft);margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--orange);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.card:nth-child(even){border-top-color:var(--blue2)}
+.card h3{margin:0;font-size:20px;color:var(--dark)}
+.card p{margin:0;color:var(--soft)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{background:#e3f1fd;color:var(--dark);font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px}
+.links{display:flex;gap:14px;margin-top:auto;padding-top:6px}
+.links a{font-weight:700;color:var(--dark)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.skills div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.skills h3{margin:0 0 8px;font-size:17px;color:var(--dark)}
+.skills p{margin:0;color:var(--soft)}
+#contact{background:var(--blue);text-align:center}
+#contact p{margin:0 0 20px}
+footer{text-align:center;color:var(--soft);font-size:14px;padding:20px}
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+<nav><b>Shivani Patel</b><div><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+<div class="hero">
+<h1>Hi, I'm Shivani. I build practical tools and solve IT problems.</h1>
+<p>IT Support and Junior Developer based in Oshawa, Ontario. Dean's Honour List graduate of Durham College's Computer Programming and Analysis program, with skills in Python, C#, JavaScript and SQL.</p>
+<div class="btns"><a class="btn o" href="#projects">See my projects</a><a class="btn w" href="https://github.com/shivani3900">My GitHub</a></div>
+</div>
+</div></header>
+
+<section id="projects"><div class="wrap">
+<h2>Projects</h2>
+<p class="sub">Things I've built, from IT tools to web development assignments.</p>
+<div class="grid">
+
+<article class="card">
+<h3>HelpDesk Hub</h3>
+<p>An IT ticket tracker with priorities, SLA countdown timers, a live dashboard and a searchable knowledge base.</p>
+<div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+<div class="links"><a href="helpdesk-hub/">Live demo</a><a href="https://github.com/shivani3900/shivani3900.github.io/tree/main/helpdesk-hub">Code</a></div>
+</article>
+
+<article class="card">
+<h3>Image Gallery</h3>
+<p>A JavaScript image gallery with clickable thumbnails and a darken and lighten button.</p>
+<div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+<div class="links"><a href="Assignment%204/Part%202/gallery-start/Part_2index.html">Live demo</a></div>
+</article>
+
+</div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+<h2>Skills</h2>
+<p class="sub">What I work with.</p>
+<div class="skills">
+<div><h3>Programming</h3><p>Python, C#, Java, JavaScript, SQL, PowerShell, HTML, CSS</p></div>
+<div><h3>IT Support</h3><p>Service desk, incident management, Microsoft 365, Active Directory, Windows and macOS</p></div>
+<div><h3>Tools</h3><p>VS Code, Git, GitHub, ServiceNow, Power BI, Excel</p></div>
+</div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<h2>Let's connect</h2>
+<p>I'm looking for IT Support, Service Desk, Technical Analyst and Junior Developer roles in the GTA.</p>
+<div class="btns" style="justify-content:center">
+<a class="btn o" href="mailto:shivani503900@gmail.com">shivani503900@gmail.com</a>
+<a class="btn w" href="https://www.linkedin.com/in/shivani-patel-0794472944">LinkedIn</a>
+</div>
+</div></section>
+
+<footer>© 2026 Shivani Patel</footer>
+</body>
 </html>
